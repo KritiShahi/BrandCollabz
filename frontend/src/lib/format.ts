@@ -31,7 +31,7 @@ export function ago(iso: string) {
 }
 
 export const listDeliverables = (items: Deliverable[]) =>
-  items.map((d) => `${d.count} ${d.format}${d.count === 1 ? "" : "s"}`).join(", ");
+  items.map((d) => `${d.count} ${d.count === 1 ? d.format : `${d.format}s`.replace(/storys$/, "stories")}`).join(", ");
 
 export const firstName = (name: string) => name.split(" ")[0];
 
@@ -63,3 +63,7 @@ export const needsManager = (status: NegotiationStatus) =>
 
 export const isClosed = (status: NegotiationStatus) =>
   status === "agreed" || status === "declined";
+
+/** How clear a reply was. Words, because this is the model's own judgement and not a measured rate. */
+export const certainty = (confidence: number) =>
+  confidence >= 0.9 ? "Clear reply" : confidence >= 0.7 ? "Mixed signals" : "Unclear reply";

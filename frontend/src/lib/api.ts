@@ -30,13 +30,31 @@ export interface Api {
 
 const BASE = process.env.NEXT_PUBLIC_API_BASE_URL?.replace(/\/$/, "");
 
+const SESSION_KEY = "creatordeal-session";
+let sessionId: string | null = null;
+
+/** A random id that keeps this visitor's deals separate. It is not a login. */
+function getSessionId(): string {
+  if (sessionId) return sessionId;
+  try {
+    sessionId = localStorage.getItem(SESSION_KEY);
+    if (!sessionId) localStorage.setItem(SESSION_KEY, (sessionId = crypto.randomUUID()));
+  } catch {
+    sessionId ??= crypto.randomUUID(); // storage is blocked, so keep it for this visit only
+  }
+  return sessionId;
+}
+
 async function request(path: string, init?: RequestInit): Promise<Response> {
   let response: Response;
   try {
     response = await fetch(`${BASE}${path}`, {
       ...init,
-      credentials: "include",
-      headers: { "Content-Type": "application/json", ...init?.headers },
+      headers: {
+        "Content-Type": "application/json",
+        "X-Session-Id": getSessionId(),
+        ...init?.headers,
+      },
     });
   } catch {
     throw new Error("Can't reach the server. It may be waking up, so try again in a minute.");

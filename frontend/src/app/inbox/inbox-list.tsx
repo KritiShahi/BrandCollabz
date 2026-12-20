@@ -5,7 +5,7 @@ import { useState } from "react";
 import { Avatar, IntentBadge, StatusBadge } from "@/components/badges";
 import { Empty, LoadError, Loading, PageHeader } from "@/components/states";
 import { api } from "@/lib/api";
-import { ago, money, percent } from "@/lib/format";
+import { ago, certainty, money } from "@/lib/format";
 import { useResource } from "@/lib/use-resource";
 import { cn } from "@/lib/utils";
 import type { Intent, Negotiation } from "@/types";
@@ -69,7 +69,7 @@ function Reply({ deal }: { deal: Negotiation }) {
   const facts = [
     reading?.proposed_fee ? `Asked for ${money(reading.proposed_fee)}` : null,
     reading?.objections.length ? `Concern: ${reading.objections.join(", ").toLowerCase()}` : null,
-    reading ? `${percent(reading.confidence)} sure of this reading` : null,
+    reading ? certainty(reading.confidence) : null,
   ].filter(Boolean);
   return (
     <li>

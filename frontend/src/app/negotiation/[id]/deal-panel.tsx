@@ -1,6 +1,6 @@
 import { ChevronDown } from "lucide-react";
 import { IntentBadge } from "@/components/badges";
-import { STRATEGY_LABEL, firstName, money, percent } from "@/lib/format";
+import { STRATEGY_LABEL, certainty, firstName, money } from "@/lib/format";
 import type { Decision, Negotiation } from "@/types";
 
 export function DealPanel({ deal }: { deal: Negotiation }) {
@@ -12,7 +12,7 @@ export function DealPanel({ deal }: { deal: Negotiation }) {
         <Section title="Latest reply">
           <div className="flex flex-wrap items-center gap-2">
             <IntentBadge intent={reading.intent} />
-            <span className="text-sm text-muted-foreground">{percent(reading.confidence)} sure</span>
+            <span className="text-sm text-muted-foreground">{certainty(reading.confidence)}</span>
           </div>
           <dl className="mt-3 space-y-1.5 text-sm">
             {reading.proposed_fee !== null && <Row label="Asked for" value={money(reading.proposed_fee)} />}
@@ -34,7 +34,7 @@ export function DealPanel({ deal }: { deal: Negotiation }) {
                   {p.label}
                   {p.evidence_type === "inferred" && (
                     <span className="font-normal text-muted-foreground">
-                      {" "}(our guess, {percent(p.confidence)} sure)
+                      {" "}(our guess)
                     </span>
                   )}
                 </p>
@@ -97,7 +97,10 @@ function Strategy({ decision }: { decision: Decision }) {
               ))}
             </ul>
             <p className="mt-3 text-xs text-muted-foreground">
-              Dark: expected result. Light: added for approaches tried less often. Policy {decision.policy_version}.
+              {decision.scores.some((s) => s.uncertainty > 0)
+                ? "Dark: expected result. Light: added for approaches tried less often."
+                : "Expected result for each approach, learned from simulated deals."}{" "}
+              Policy {decision.policy_version}.
             </p>
           </>
         )}
