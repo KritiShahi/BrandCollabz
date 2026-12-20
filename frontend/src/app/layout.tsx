@@ -7,7 +7,7 @@ const display = Gabarito({ variable: "--font-display", subsets: ["latin"] });
 const body = Nunito_Sans({ variable: "--font-body", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "CreatorDeal AI", template: "%s · CreatorDeal AI" },
+  title: { default: "BrandCollabz", template: "%s · BrandCollabz" },
   description: "Match brand offers to creators, read their replies and agree terms both sides want.",
 };
 

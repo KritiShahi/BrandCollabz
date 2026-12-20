@@ -28,7 +28,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           href="/dashboard"
           className="hidden px-3 font-heading text-xl font-bold tracking-tight md:block"
         >
-          CreatorDeal
+          BrandCollabz
         </Link>
         <nav
           aria-label="Main"
@@ -53,9 +53,6 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             );
           })}
         </nav>
-        <p className="hidden px-3 text-xs leading-relaxed text-white/70 md:mt-auto md:block">
-          Every creator and brand here is invented. Nothing is sent to real people.
-        </p>
       </aside>
       <div className="min-w-0 pb-20 md:pb-0">
         {usingSampleData && (

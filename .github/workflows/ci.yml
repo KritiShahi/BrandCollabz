@@ -68,10 +68,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
-      - run: docker build -f backend/Dockerfile -t creatordeal .
+      - run: docker build -f backend/Dockerfile -t brandcollabz .
       - name: Start the image and load deals
         run: |
-          docker run -d --name api -p 8000:9000 -e PORT=9000 -e LLM_PROVIDER=stub creatordeal
+          docker run -d --name api -p 8000:9000 -e PORT=9000 -e LLM_PROVIDER=stub brandcollabz
           curl --fail --silent --retry 20 --retry-delay 1 --retry-all-errors http://127.0.0.1:8000/health
           curl --fail --silent -H "X-Session-Id: ci-smoke-test-0001" http://127.0.0.1:8000/negotiations | grep -q Maya
       - if: failure()

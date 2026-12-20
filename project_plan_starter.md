@@ -1,6 +1,6 @@
-# CreatorDeal AI --- Claude Code Project Guide
+# BrandCollabz --- Claude Code Project Guide
 
-> **Project:** CreatorDeal AI\
+> **Project:** BrandCollabz\
 > **Purpose:** Adaptive creator-partnership matching and multi-turn
 > negotiation using contextual bandits and agentic AI.\
 > **Hackathon constraint:** Deliver a reliable, deployed MVP in
@@ -13,7 +13,7 @@ infrastructure.
 
 ## 1. Product vision
 
-CreatorDeal AI helps a brand or talent manager:
+BrandCollabz helps a brand or talent manager:
 
 1.  Find creators who fit a campaign.
 2.  Understand creator replies and classify their intent.
@@ -86,7 +86,7 @@ sensible equivalent. Do not reorganize working code just to match the
 tree.
 
 ``` text
-creatordeal-ai/
+brandcollabz/
 ├── frontend/
 │   ├── src/
 │   │   ├── app/
@@ -704,7 +704,7 @@ Prefer a working vertical slice over empty scaffolding.
 
 ## 19. Product positioning
 
-**CreatorDeal AI --- Adaptive Creator Partnership Negotiation Platform**
+**BrandCollabz --- Adaptive Creator Partnership Negotiation Platform**
 
 An AI-powered platform that matches creators to campaigns, interprets
 creator responses, and adapts partnership offers using contextual

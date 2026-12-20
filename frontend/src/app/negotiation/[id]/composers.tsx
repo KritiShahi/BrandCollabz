@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { api } from "@/lib/api";
-import { firstName, money } from "@/lib/format";
+import { money } from "@/lib/format";
 import type { Negotiation } from "@/types";
 import type { Act } from "./workspace";
 
@@ -19,7 +19,6 @@ interface Props {
 export function ReplyBox({ deal, busy, act }: Props) {
   const [text, setText] = useState("");
   const requestId = useRef<string | null>(null);
-  const name = firstName(deal.creator.name);
   const within = Math.round((deal.cap * 0.9) / 50) * 50;
   const over = Math.round((deal.cap * 1.4) / 50) * 50;
   const examples = [
@@ -42,7 +41,7 @@ export function ReplyBox({ deal, busy, act }: Props) {
       }}
     >
       <Label htmlFor="reply" className="font-heading text-lg font-semibold">
-        Add {name}&apos;s reply
+        Reply as {deal.creator.name}
       </Label>
       <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
         <span className="text-muted-foreground">Try one:</span>
@@ -67,7 +66,7 @@ export function ReplyBox({ deal, busy, act }: Props) {
         }}
       />
       <Button type="submit" className="mt-3 h-10 px-4" disabled={busy || !text.trim()}>
-        {busy ? "Reading reply…" : "Read reply"}
+        {busy ? "Sending message…" : "Send message to manager"}
       </Button>
     </form>
   );

@@ -1,1 +1,1 @@
-"""CreatorDeal AI backend."""
+"""BrandCollabz backend."""
