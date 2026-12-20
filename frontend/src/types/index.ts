@@ -28,6 +28,17 @@ export interface Creator {
   usual_rate: number;
   refused_categories: string[];
   available_from: string;
+  /** Null when unknown. Matching then scores it as neutral. */
+  average_views: number | null;
+  average_likes: number | null;
+  average_comments: number | null;
+  response_hours: number | null;
+  monthly_capacity: number | null;
+  current_bookings: number | null;
+  preferred_industries: string[];
+  audience_interests: string[];
+  /** Share of the audience by country code, from 0 to 1. */
+  audience_countries: Record<string, number>;
 }
 
 export interface CampaignInput {

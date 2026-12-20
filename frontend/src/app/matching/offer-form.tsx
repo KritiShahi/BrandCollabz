@@ -11,7 +11,11 @@ import { SAMPLE_OFFER } from "@/lib/sample/data";
 import { errorMessage } from "@/lib/use-resource";
 import type { Campaign, CampaignInput, Objective } from "@/types";
 
-const CATEGORIES = ["Skincare", "Beauty", "Wellness", "Food", "Fitness", "Outdoors", "Lifestyle"];
+const CATEGORIES = [
+  "Skincare", "Beauty", "Fashion", "Wellness", "Food", "Fitness", "Outdoors", "Travel",
+  "Lifestyle", "Parenting", "Technology", "Gaming", "Finance", "Education", "Entertainment",
+  "Alcohol",
+];
 const FORMATS = ["Instagram reel", "Instagram story", "TikTok video", "YouTube video"];
 const OBJECTIVES: { value: Objective; label: string }[] = [
   { value: "awareness", label: "Reach new people" },

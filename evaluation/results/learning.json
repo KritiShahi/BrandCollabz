@@ -1,0 +1,131 @@
+{
+  "simulated": true,
+  "policy_version": "sim-v2",
+  "feedback_count": 12000,
+  "strategies": [
+    {
+      "strategy": "COMPENSATION_FOCUSED",
+      "selections": 1416,
+      "mean_reward": 0.6807462686567165
+    },
+    {
+      "strategy": "CREATIVE_FREEDOM",
+      "selections": 2275,
+      "mean_reward": 0.58531890541946
+    },
+    {
+      "strategy": "LONG_TERM_PARTNERSHIP",
+      "selections": 15675,
+      "mean_reward": 0.7656487970047736
+    },
+    {
+      "strategy": "HYBRID_COMPENSATION",
+      "selections": 1207,
+      "mean_reward": 0.7079711115605027
+    }
+  ],
+  "reward_over_time": [
+    {
+      "step": 600,
+      "reward": 0.6435619125258499
+    },
+    {
+      "step": 1200,
+      "reward": 0.6753134707546757
+    },
+    {
+      "step": 1800,
+      "reward": 0.6876497237161717
+    },
+    {
+      "step": 2400,
+      "reward": 0.706964350348604
+    },
+    {
+      "step": 3000,
+      "reward": 0.6891818208890556
+    },
+    {
+      "step": 3600,
+      "reward": 0.705228461656242
+    },
+    {
+      "step": 4200,
+      "reward": 0.6914313058664587
+    },
+    {
+      "step": 4800,
+      "reward": 0.6905682180924247
+    },
+    {
+      "step": 5400,
+      "reward": 0.7023529166303905
+    },
+    {
+      "step": 6000,
+      "reward": 0.6995887820220319
+    },
+    {
+      "step": 6600,
+      "reward": 0.7088189200797919
+    },
+    {
+      "step": 7200,
+      "reward": 0.6953738035358082
+    },
+    {
+      "step": 7800,
+      "reward": 0.7096725941811682
+    },
+    {
+      "step": 8400,
+      "reward": 0.6980921740073069
+    },
+    {
+      "step": 9000,
+      "reward": 0.7100282192033636
+    },
+    {
+      "step": 9600,
+      "reward": 0.7132869488580756
+    },
+    {
+      "step": 10200,
+      "reward": 0.7163967976497945
+    },
+    {
+      "step": 10800,
+      "reward": 0.7067130622854285
+    },
+    {
+      "step": 11400,
+      "reward": 0.7004597788753929
+    },
+    {
+      "step": 12000,
+      "reward": 0.7042802145782102
+    }
+  ],
+  "shift": [
+    {
+      "strategy": "COMPENSATION_FOCUSED",
+      "before": 0.0,
+      "after": 0.5432699067829582
+    },
+    {
+      "strategy": "CREATIVE_FREEDOM",
+      "before": 0.0,
+      "after": 0.5259282709458888
+    },
+    {
+      "strategy": "LONG_TERM_PARTNERSHIP",
+      "before": 0.0,
+      "after": 0.5914134396180342
+    },
+    {
+      "strategy": "HYBRID_COMPENSATION",
+      "before": 0.0,
+      "after": 0.3812103550728612
+    }
+  ]
+}

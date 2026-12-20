@@ -1,0 +1,94 @@
+{
+  "simulated": true,
+  "seeds": 20,
+  "held_out_types": [
+    "Premium and brand-protective",
+    "Minimal deliverables",
+    "Cautious questioner"
+  ],
+  "policies": [
+    {
+      "policy": "Same strategy every time",
+      "mean_reward": 0.7160517268531212,
+      "reward_std": 0.014857505157231757,
+      "cumulative_reward": 214.81551805593637,
+      "acceptance_rate": 0.868,
+      "acceptance_std": 0.019717300267140043,
+      "budget_compliance": 1.0,
+      "routed_to_brand": 0.35266666666666663,
+      "mean_turns": 2.1409999999999996,
+      "mean_fee": 997.3149999999998
+    },
+    {
+      "policy": "Random strategy",
+      "mean_reward": 0.6406058022368899,
+      "reward_std": 0.014237342615951555,
+      "cumulative_reward": 192.18174067106696,
+      "acceptance_rate": 0.8139999999999998,
+      "acceptance_std": 0.019333938284546257,
+      "budget_compliance": 1.0,
+      "routed_to_brand": 0.33416666666666667,
+      "mean_turns": 2.209166666666667,
+      "mean_fee": 1006.2366666666669
+    },
+    {
+      "policy": "LinUCB",
+      "mean_reward": 0.6952283322293129,
+      "reward_std": 0.013543157972968883,
+      "cumulative_reward": 208.5684996687939,
+      "acceptance_rate": 0.8845000000000001,
+      "acceptance_std": 0.018234181640999395,
+      "budget_compliance": 1.0,
+      "routed_to_brand": 0.35266666666666663,
+      "mean_turns": 2.1438333333333337,
+      "mean_fee": 1026.7316666666666
+    }
+  ],
+  "intents": null,
+  "familiar_types": [
+    {
+      "policy": "Same strategy every time",
+      "mean_reward": 0.7519736274741877,
+      "reward_std": 0.012344102143175552,
+      "cumulative_reward": 225.59208824225635,
+      "acceptance_rate": 0.933,
+      "acceptance_std": 0.01723250023436778,
+      "budget_compliance": 1.0,
+      "routed_to_brand": 0.15650000000000003,
+      "mean_turns": 1.8753333333333333,
+      "mean_fee": 942.2950000000001
+    },
+    {
+      "policy": "Random strategy",
+      "mean_reward": 0.6829174422066088,
+      "reward_std": 0.009625559131534577,
+      "cumulative_reward": 204.87523266198264,
+      "acceptance_rate": 0.8838333333333332,
+      "acceptance_std": 0.013691462316015665,
+      "budget_compliance": 1.0,
+      "routed_to_brand": 0.15616666666666668,
+      "mean_turns": 1.9425000000000001,
+      "mean_fee": 960.1066666666668
+    },
+    {
+      "policy": "LinUCB",
+      "mean_reward": 0.7869564402872286,
+      "reward_std": 0.008810988966225947,
+      "cumulative_reward": 236.0869320861685,
+      "acceptance_rate": 0.9611666666666666,
+      "acceptance_std": 0.01088348714326713,
+      "budget_compliance": 1.0,
+      "routed_to_brand": 0.15650000000000003,
+      "mean_turns": 1.778333333333333,
+      "mean_fee": 955.7316666666666
+    }
+  ],
+  "notes": {
+    "alpha": 1.0,
+    "fixed_strategy": "LONG_TERM_PARTNERSHIP",
+    "training_deals": 2000,
+    "test_deals_per_seed": 300,
+    "linucb_minus_fixed_mean": -0.020823394623808368,
+    "seeds_where_linucb_beats_fixed": 0
+  }
+}

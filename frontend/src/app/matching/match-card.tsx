@@ -25,6 +25,7 @@ export function MatchCard({
           <dl className="tabular mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm">
             <Fact label="Followers" value={compact(creator.followers)} />
             <Fact label="Engagement" value={percent(creator.engagement_rate, 1)} />
+            {creator.average_views != null && <Fact label="Views per post" value={compact(creator.average_views)} />}
             <Fact label="Usual rate" value={money(creator.usual_rate)} />
             <Fact label="Free from" value={shortDate(creator.available_from)} />
           </dl>

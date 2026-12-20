@@ -67,12 +67,21 @@ async function change(id: string, apply: (n: Negotiation, store: Store) => void)
 
 const RELATED: Record<string, string[]> = {
   Skincare: ["Beauty", "Wellness", "Lifestyle"],
-  Beauty: ["Skincare", "Lifestyle"],
+  Beauty: ["Skincare", "Fashion", "Lifestyle"],
+  Fashion: ["Beauty", "Lifestyle"],
   Wellness: ["Skincare", "Fitness", "Lifestyle"],
-  Food: ["Lifestyle", "Wellness"],
+  Food: ["Lifestyle", "Wellness", "Travel"],
   Fitness: ["Wellness", "Outdoors"],
-  Outdoors: ["Fitness", "Lifestyle"],
-  Lifestyle: ["Beauty", "Food", "Wellness"],
+  Outdoors: ["Fitness", "Travel", "Lifestyle"],
+  Travel: ["Outdoors", "Food", "Lifestyle"],
+  Lifestyle: ["Beauty", "Fashion", "Food", "Wellness", "Travel", "Parenting", "Entertainment"],
+  Parenting: ["Lifestyle", "Education"],
+  Technology: ["Gaming", "Education", "Finance"],
+  Gaming: ["Technology", "Entertainment"],
+  Finance: ["Education", "Technology"],
+  Education: ["Finance", "Technology", "Parenting"],
+  Entertainment: ["Gaming", "Lifestyle"],
+  Alcohol: ["Food", "Lifestyle", "Entertainment"],
 };
 
 function match(campaign: Campaign): MatchResult {
@@ -84,6 +93,10 @@ function match(campaign: Campaign): MatchResult {
       excluded.push({ creator, reason: `Minimum rate is ${money(creator.min_rate)}, above the ${money(campaign.budget)} budget` });
     } else if (creator.refused_categories.includes(campaign.category)) {
       excluded.push({ creator, reason: `Doesn't take ${campaign.category.toLowerCase()} campaigns` });
+    } else if (campaign.category === "Alcohol" && /\b(1\d|20)-(1\d|2[0-4])\b/.test(creator.audience)) {
+      excluded.push({ creator, reason: "Audience is too young for an alcohol campaign" });
+    } else if (creator.monthly_capacity != null && (creator.current_bookings ?? 0) >= creator.monthly_capacity) {
+      excluded.push({ creator, reason: `Fully booked, with ${creator.current_bookings} of ${creator.monthly_capacity} brand deals taken this month` });
     } else if (campaign.deadline && creator.available_from > campaign.deadline) {
       excluded.push({ creator, reason: "Not available before the deadline" });
     } else {
@@ -94,6 +107,7 @@ function match(campaign: Campaign): MatchResult {
   return { campaign, matches, excluded };
 }
 
+/** A simpler version of the scoring in backend/app/services/matching.py, with the same weights. */
 function score(creator: Creator, campaign: Campaign): Match {
   const same = creator.niche === campaign.category;
   const related = RELATED[campaign.category]?.includes(creator.niche);
@@ -105,20 +119,33 @@ function score(creator: Creator, campaign: Campaign): Match {
   const format = campaign.deliverables.length ? fits / campaign.deliverables.length : 0.5;
   const pay = Math.min(1, campaign.budget / creator.usual_rate);
   const engagement = Math.min(1, creator.engagement_rate / 0.1);
+  const wants = creator.preferred_industries.includes(campaign.category);
+  const niche = 0.8 * (same ? 1 : related ? 0.6 : 0.1) + (wants ? 0.2 : 0);
+  const interested = creator.audience_interests.includes(campaign.category) ? 1 : 0;
+  const unit = (value: number) => Math.min(1, Math.max(0, value));
+  const cost = creator.average_views ? (1000 * creator.usual_rate) / creator.average_views : null;
+  const hours = creator.response_hours;
+  const daysLeft = (new Date(campaign.deadline).getTime() - Date.now()) / 86_400_000;
+  const slowest = daysLeft <= 14 ? 48 : 96;
 
   const part = (
     key: string, label: string, weight: number, value: number, note: string, missing = false,
   ): MatchComponent => ({ key, label, weight, points: Math.round(weight * value), note, missing });
 
   const components = [
-    part("niche", "Niche and product", 25, same ? 1 : related ? 0.6 : 0.15,
-      same ? `Covers ${creator.niche.toLowerCase()} directly` : related ? `${creator.niche} sits close to ${campaign.category.toLowerCase()}` : `${creator.niche} is far from ${campaign.category.toLowerCase()}`),
-    part("audience", "Audience and goal", 20, audience,
+    part("niche", "Niche and product", 20, niche,
+      (same ? `Covers ${creator.niche.toLowerCase()} directly` : related ? `${creator.niche} sits close to ${campaign.category.toLowerCase()}` : `${creator.niche} is far from ${campaign.category.toLowerCase()}`)
+        + (wants ? `, and wants ${campaign.category.toLowerCase()} brands` : "")),
+    part("audience", "Audience and goal", 20, 0.85 * audience + 0.15 * interested,
       audienceKnown ? creator.audience : "The offer doesn't say who it's for", !audienceKnown),
-    part("pay", "Pay", 20, pay, `Usually charges ${money(creator.usual_rate)}`),
-    part("format", "Content format", 15, format, format === 1 ? "Makes every format requested" : "Doesn't make every format requested"),
+    part("pay", "Pay", 15, pay, `Usually charges ${money(creator.usual_rate)}`),
+    part("format", "Content format", 10, format, format === 1 ? "Makes every format requested" : "Doesn't make every format requested"),
     part("engagement", "Engagement", 10, engagement, `${(creator.engagement_rate * 100).toFixed(1)}% engagement`),
+    part("value", "Value for money", 10, cost === null ? 0.5 : unit((45 - cost) / 30),
+      cost === null ? "Views per post aren't known" : `About ${money(cost)} per 1,000 views at their usual rate`, cost === null),
     part("preferences", "Stated preferences", 10, 0.5, "No preferences on record yet", true),
+    part("response", "Reply speed", 5, hours === null ? 0.5 : unit((slowest - hours) / (slowest - 12)),
+      hours === null ? "Reply time isn't known" : `Usually replies within ${hours} hours`, hours === null),
   ];
   const best = [...components].filter((c) => !c.missing).sort((a, b) => b.points / b.weight - a.points / a.weight);
   return {

@@ -17,7 +17,7 @@ CreatorDeal AI helps a **talent manager** turn a brand offer into a creator's ye
 **In scope:** synthetic creators, with simulated or manually entered replies.
 **Out of scope:** social-platform integrations, real outreach, payments, binding contracts, custom LLM training, vector databases, Redis, microservices, Kubernetes, full RL.
 
-**Status:** early build. The folder structure is in place, and all frontend screens are built. They run on sample data (`frontend/src/lib/sample/`) until `NEXT_PUBLIC_API_BASE_URL` is set. The backend has only `/health`. Update this as work lands.
+**Status:** early build. The folder structure is in place, and all frontend screens are built. They run on sample data (`frontend/src/lib/sample/`) until `NEXT_PUBLIC_API_BASE_URL` is set. The backend runs the whole negotiation locally with Ollama, on 50 invented seed creators (`data/build_seed.py`). Not done: Adaption data, reply accuracy measurement, OpenAI, Docker, CI, deployment, `/simulation/run` (use `evaluation/evaluate_bandit.py`). Update this as work lands.
 
 ## 2. Rules that must not break
 
@@ -138,16 +138,18 @@ evaluation/           reply_test_set.json, evaluate_intents.py, evaluate_bandit.
 Every screen needs loading, empty, error and retry states.
 
 ### Matching engine
-Exclude creators whose minimum rate is above budget, whose category conflicts, or who are unavailable by the deadline, and show the reason. Score the rest out of 100:
+Exclude creators whose minimum rate is above budget, whose category conflicts, who are fully booked this month, whose main audience is 18-24 when the product is alcohol, or who are unavailable by the deadline, and show the reason. Score the rest out of 100:
 
 | Component | Weight |
 |---|---|
-| Niche and product category | 25 |
-| Audience and campaign objective | 20 |
-| Compensation compatibility | 20 |
-| Content format | 15 |
+| Niche, product category and preferred industries | 20 |
+| Audience (people, country, interests) and campaign objective | 20 |
+| Compensation compatibility | 15 |
+| Content format | 10 |
 | Engagement rate | 10 |
+| Value for money (cost per 1,000 views) | 10 |
 | Creator-stated preferences | 10 |
+| Reply speed, stricter near the deadline | 5 |
 
 Weights are configurable assumptions. Return each component, flag missing data, and never call the score a probability of success.
 
@@ -171,7 +173,7 @@ update:    A[a] += outer(x, x)     b[a] += r * x
 ```
 
 - Start with `A` as identity and `b` as zeros. Use `numpy.linalg.solve`, not an explicit inverse.
-- `alpha` is configurable. Check vector dimensions and finite values.
+- `alpha` is configurable. Training explores; live deals use `LIVE_ALPHA`, which is 0 (off) by default, and still learn from closed deals. Check vector dimensions and finite values.
 - Save `A`, `b`, feature version and policy version in the database, and lock or serialise updates.
 - Log every selection with its scores, context and versions.
 
@@ -184,7 +186,7 @@ update:    A[a] += outer(x, x)     b[a] += r * x
 Fee fit means closeness to the creator's usual rate, within the brand's cap. Weights are prototype assumptions, not validated constants.
 
 ### Evaluation
-- **Bandit:** static vs random feasible vs LinUCB, over multiple seeds. Report cumulative reward, acceptance rate, budget compliance, turns, cost and variation. Split creator **types** into training, validation (for tuning `alpha`) and held-out test.
+- **Bandit:** static vs random feasible vs LinUCB, over multiple seeds. Report cumulative reward, acceptance rate, budget compliance, turns, cost and variation. Split creator **types** into training and held-out test; tune `alpha` by leaving out each training type in turn. Keep replaced policies in `data/policies/`.
 - **Replies:** accuracy, precision, recall, macro F1 and a confusion matrix on held-out, hand-checked replies.
 
 ## 7. API
@@ -207,7 +209,7 @@ Fee fit means closeness to the creator's usual rate, within the brand's cap. Wei
 | GET | `/analytics/bandit`, `/analytics/evaluation` | Policy metrics; evaluation report |
 | POST | `/simulation/run` | Run the synthetic evaluation |
 
-Request and response shapes are defined in `frontend/src/types/index.ts`; backend schemas must match them. Message requests carry a request ID, so a retry never creates a duplicate turn.
+Request and response shapes are defined in `frontend/src/types/index.ts`; backend schemas must match them. Every request except `/health`, `/creators` and analytics needs an `X-Session-Id` header, a random ID that keeps visitors' deals apart. Message requests carry a request ID, so a retry never creates a duplicate turn.
 
 ## 8. Database
 

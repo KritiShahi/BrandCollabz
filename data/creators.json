@@ -1,0 +1,1986 @@
+[
+  {
+    "id": "c01",
+    "name": "Maya Rowntree",
+    "niche": "Skincare",
+    "bio": "Plain-spoken skincare routines for sensitive skin, filmed in one take.",
+    "followers": 85000,
+    "engagement_rate": 0.065,
+    "audience": "Women 18-34, US",
+    "formats": [
+      "Instagram reel",
+      "Instagram story"
+    ],
+    "min_rate": 700,
+    "usual_rate": 900,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 2,
+    "behaviour": "creative_control",
+    "average_views": 38000,
+    "response_hours": 8,
+    "monthly_capacity": 4,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Skincare",
+      "Beauty",
+      "Wellness"
+    ],
+    "audience_interests": [
+      "Skincare",
+      "Beauty",
+      "Lifestyle"
+    ],
+    "audience_countries": {
+      "US": 0.64,
+      "UK": 0.12,
+      "CA": 0.08
+    },
+    "average_likes": 5304,
+    "average_comments": 221
+  },
+  {
+    "id": "c02",
+    "name": "Theo Kessling",
+    "niche": "Beauty",
+    "bio": "Barber turned grooming reviewer who tests products for a full month.",
+    "followers": 42000,
+    "engagement_rate": 0.081,
+    "audience": "Men 18-34, US",
+    "formats": [
+      "TikTok video",
+      "Instagram reel"
+    ],
+    "min_rate": 400,
+    "usual_rate": 600,
+    "refused_categories": [],
+    "available_in_days": 1,
+    "behaviour": "rate_focused",
+    "average_views": 24000,
+    "response_hours": 5,
+    "monthly_capacity": 4,
+    "current_bookings": 2,
+    "preferred_industries": [
+      "Beauty",
+      "Skincare",
+      "Fashion"
+    ],
+    "audience_interests": [
+      "Beauty",
+      "Fitness",
+      "Fashion"
+    ],
+    "audience_countries": {
+      "US": 0.71,
+      "UK": 0.09,
+      "CA": 0.07
+    },
+    "average_likes": 3232,
+    "average_comments": 170
+  },
+  {
+    "id": "c03",
+    "name": "Ines Palafox",
+    "niche": "Wellness",
+    "bio": "Slow mornings, herbal teas and honest notes on burnout.",
+    "followers": 120000,
+    "engagement_rate": 0.048,
+    "audience": "Women 25-44, US",
+    "formats": [
+      "Instagram reel",
+      "YouTube video"
+    ],
+    "min_rate": 800,
+    "usual_rate": 1100,
+    "refused_categories": [
+      "Alcohol",
+      "Gambling"
+    ],
+    "available_in_days": 4,
+    "behaviour": "long_term_partner",
+    "average_views": 43000,
+    "response_hours": 30,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Wellness",
+      "Food",
+      "Skincare"
+    ],
+    "audience_interests": [
+      "Wellness",
+      "Food",
+      "Travel"
+    ],
+    "audience_countries": {
+      "US": 0.58,
+      "UK": 0.14,
+      "AU": 0.07
+    },
+    "average_likes": 5414,
+    "average_comments": 346
+  },
+  {
+    "id": "c04",
+    "name": "Jo Larkfield",
+    "niche": "Lifestyle",
+    "bio": "Small-flat living, thrift finds and weeknight dinners.",
+    "followers": 31000,
+    "engagement_rate": 0.092,
+    "audience": "Women 18-34, UK",
+    "formats": [
+      "Instagram reel",
+      "TikTok video"
+    ],
+    "min_rate": 300,
+    "usual_rate": 450,
+    "refused_categories": [],
+    "available_in_days": 0,
+    "behaviour": "new_and_eager",
+    "average_views": 19000,
+    "response_hours": 3,
+    "monthly_capacity": 5,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Lifestyle",
+      "Food",
+      "Fashion"
+    ],
+    "audience_interests": [
+      "Lifestyle",
+      "Food",
+      "Fashion"
+    ],
+    "audience_countries": {
+      "UK": 0.66,
+      "US": 0.14,
+      "IE": 0.08
+    },
+    "average_likes": 2766,
+    "average_comments": 86
+  },
+  {
+    "id": "c05",
+    "name": "Dev Anand-Hollis",
+    "niche": "Fitness",
+    "bio": "Kettlebell programmes for people who hate gyms.",
+    "followers": 210000,
+    "engagement_rate": 0.037,
+    "audience": "Men 25-44, US",
+    "formats": [
+      "YouTube video",
+      "Instagram reel"
+    ],
+    "min_rate": 1500,
+    "usual_rate": 2200,
+    "refused_categories": [
+      "Alcohol"
+    ],
+    "available_in_days": 3,
+    "behaviour": "premium_protective",
+    "average_views": 64000,
+    "response_hours": 48,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Fitness",
+      "Wellness",
+      "Technology"
+    ],
+    "audience_interests": [
+      "Fitness",
+      "Outdoors",
+      "Wellness"
+    ],
+    "audience_countries": {
+      "US": 0.55,
+      "UK": 0.15,
+      "CA": 0.1
+    },
+    "average_likes": 7459,
+    "average_comments": 311
+  },
+  {
+    "id": "c06",
+    "name": "Priya Wexcombe",
+    "niche": "Skincare",
+    "bio": "Cosmetic chemist explaining what ingredients actually do.",
+    "followers": 64000,
+    "engagement_rate": 0.071,
+    "audience": "Women 18-34, US",
+    "formats": [
+      "TikTok video",
+      "Instagram reel"
+    ],
+    "min_rate": 650,
+    "usual_rate": 850,
+    "refused_categories": [],
+    "available_in_days": 40,
+    "behaviour": "schedule_sensitive",
+    "average_views": 35000,
+    "response_hours": 20,
+    "monthly_capacity": 3,
+    "current_bookings": 2,
+    "preferred_industries": [
+      "Skincare",
+      "Beauty",
+      "Education"
+    ],
+    "audience_interests": [
+      "Skincare",
+      "Beauty",
+      "Education"
+    ],
+    "audience_countries": {
+      "US": 0.6,
+      "CA": 0.11,
+      "UK": 0.1
+    },
+    "average_likes": 4317,
+    "average_comments": 227
+  },
+  {
+    "id": "c07",
+    "name": "Sol Marchetti",
+    "niche": "Food",
+    "bio": "Regional pasta shapes, one per week, with a lot of flour.",
+    "followers": 97000,
+    "engagement_rate": 0.054,
+    "audience": "Adults 25-54, US",
+    "formats": [
+      "Instagram reel",
+      "TikTok video"
+    ],
+    "min_rate": 600,
+    "usual_rate": 800,
+    "refused_categories": [],
+    "available_in_days": 2,
+    "behaviour": "cautious_questioner",
+    "average_views": 41000,
+    "response_hours": 26,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Food",
+      "Travel",
+      "Lifestyle"
+    ],
+    "audience_interests": [
+      "Food",
+      "Travel"
+    ],
+    "audience_countries": {
+      "US": 0.57,
+      "CA": 0.1,
+      "UK": 0.1
+    },
+    "average_likes": 4924,
+    "average_comments": 314
+  },
+  {
+    "id": "c08",
+    "name": "Noor Ashgrove",
+    "niche": "Beauty",
+    "bio": "Makeup for glasses wearers and anyone with ten minutes.",
+    "followers": 56000,
+    "engagement_rate": 0.077,
+    "audience": "Women 18-34, US",
+    "formats": [
+      "Instagram reel",
+      "Instagram story",
+      "TikTok video"
+    ],
+    "min_rate": 500,
+    "usual_rate": 700,
+    "refused_categories": [
+      "Skincare"
+    ],
+    "available_in_days": 1,
+    "behaviour": "performance_open",
+    "average_views": 28000,
+    "response_hours": 10,
+    "monthly_capacity": 4,
+    "current_bookings": 2,
+    "preferred_industries": [
+      "Beauty",
+      "Fashion"
+    ],
+    "audience_interests": [
+      "Beauty",
+      "Fashion",
+      "Skincare"
+    ],
+    "audience_countries": {
+      "US": 0.68,
+      "UK": 0.1,
+      "CA": 0.07
+    },
+    "average_likes": 4183,
+    "average_comments": 129
+  },
+  {
+    "id": "c09",
+    "name": "Callum Brightwater",
+    "niche": "Outdoors",
+    "bio": "Wild camping on a budget, whatever the forecast says.",
+    "followers": 73000,
+    "engagement_rate": 0.059,
+    "audience": "Adults 18-44, UK",
+    "formats": [
+      "YouTube video",
+      "Instagram reel"
+    ],
+    "min_rate": 500,
+    "usual_rate": 750,
+    "refused_categories": [],
+    "available_in_days": 5,
+    "behaviour": "minimal_deliverables",
+    "average_views": 31000,
+    "response_hours": 52,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Outdoors",
+      "Travel"
+    ],
+    "audience_interests": [
+      "Outdoors",
+      "Travel",
+      "Fitness"
+    ],
+    "audience_countries": {
+      "UK": 0.61,
+      "US": 0.13,
+      "IE": 0.07
+    },
+    "average_likes": 4135,
+    "average_comments": 172
+  },
+  {
+    "id": "c10",
+    "name": "Zadie Fenwright",
+    "niche": "Lifestyle",
+    "bio": "Student life, study playlists and the occasional disaster bake.",
+    "followers": 18500,
+    "engagement_rate": 0.11,
+    "audience": "Women 18-24, US",
+    "formats": [
+      "TikTok video",
+      "Instagram story"
+    ],
+    "min_rate": 150,
+    "usual_rate": 250,
+    "refused_categories": [],
+    "available_in_days": 0,
+    "behaviour": "new_and_eager",
+    "average_views": 13500,
+    "response_hours": 2,
+    "monthly_capacity": 5,
+    "current_bookings": 0,
+    "preferred_industries": [
+      "Lifestyle",
+      "Education",
+      "Food"
+    ],
+    "audience_interests": [
+      "Lifestyle",
+      "Education",
+      "Beauty"
+    ],
+    "audience_countries": {
+      "US": 0.74,
+      "CA": 0.08,
+      "UK": 0.06
+    },
+    "average_likes": 1933,
+    "average_comments": 102
+  },
+  {
+    "id": "c11",
+    "name": "Bram Oyelaran-Voss",
+    "niche": "Food",
+    "bio": "One-pan dinners tested by two very picky children.",
+    "followers": 148000,
+    "engagement_rate": 0.044,
+    "audience": "Women 25-44, US",
+    "formats": [
+      "Instagram reel",
+      "TikTok video"
+    ],
+    "min_rate": 750,
+    "usual_rate": 1000,
+    "refused_categories": [
+      "Alcohol"
+    ],
+    "available_in_days": 3,
+    "behaviour": "long_term_partner",
+    "average_views": 52000,
+    "response_hours": 22,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Food",
+      "Parenting",
+      "Lifestyle"
+    ],
+    "audience_interests": [
+      "Food",
+      "Parenting"
+    ],
+    "audience_countries": {
+      "US": 0.69,
+      "CA": 0.1,
+      "AU": 0.05
+    },
+    "average_likes": 6121,
+    "average_comments": 391
+  },
+  {
+    "id": "c12",
+    "name": "Lettie Quillfeather",
+    "niche": "Beauty",
+    "bio": "Vintage make-up looks rebuilt with modern products.",
+    "followers": 39000,
+    "engagement_rate": 0.084,
+    "audience": "Women 25-44, UK",
+    "formats": [
+      "Instagram reel",
+      "YouTube video"
+    ],
+    "min_rate": 450,
+    "usual_rate": 650,
+    "refused_categories": [],
+    "available_in_days": 2,
+    "behaviour": "creative_control",
+    "average_views": 20000,
+    "response_hours": 14,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Beauty",
+      "Fashion"
+    ],
+    "audience_interests": [
+      "Beauty",
+      "Fashion",
+      "Entertainment"
+    ],
+    "audience_countries": {
+      "UK": 0.59,
+      "US": 0.2,
+      "AU": 0.06
+    },
+    "average_likes": 3178,
+    "average_comments": 98
+  },
+  {
+    "id": "c13",
+    "name": "Rafi Stonebridge",
+    "niche": "Fitness",
+    "bio": "Couch to first pull-up, documented week by week.",
+    "followers": 52000,
+    "engagement_rate": 0.069,
+    "audience": "Men 18-34, US",
+    "formats": [
+      "TikTok video",
+      "Instagram reel"
+    ],
+    "min_rate": 400,
+    "usual_rate": 550,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 1,
+    "behaviour": "performance_open",
+    "average_views": 27000,
+    "response_hours": 6,
+    "monthly_capacity": 4,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Fitness",
+      "Food",
+      "Technology"
+    ],
+    "audience_interests": [
+      "Fitness",
+      "Wellness",
+      "Gaming"
+    ],
+    "audience_countries": {
+      "US": 0.66,
+      "CA": 0.09,
+      "UK": 0.09
+    },
+    "average_likes": 3444,
+    "average_comments": 144
+  },
+  {
+    "id": "c14",
+    "name": "Odile Marchbanks",
+    "niche": "Wellness",
+    "bio": "Sleep science without the gadgets or the guilt.",
+    "followers": 88000,
+    "engagement_rate": 0.051,
+    "audience": "Adults 25-54, US",
+    "formats": [
+      "YouTube video",
+      "Instagram reel"
+    ],
+    "min_rate": 900,
+    "usual_rate": 1200,
+    "refused_categories": [
+      "Alcohol"
+    ],
+    "available_in_days": 6,
+    "behaviour": "cautious_questioner",
+    "average_views": 30000,
+    "response_hours": 40,
+    "monthly_capacity": 2,
+    "current_bookings": 0,
+    "preferred_industries": [
+      "Wellness",
+      "Education"
+    ],
+    "audience_interests": [
+      "Wellness",
+      "Education",
+      "Technology"
+    ],
+    "audience_countries": {
+      "US": 0.56,
+      "UK": 0.16,
+      "CA": 0.08
+    },
+    "average_likes": 4264,
+    "average_comments": 224
+  },
+  {
+    "id": "c15",
+    "name": "Tamsin Hale-Ortega",
+    "niche": "Outdoors",
+    "bio": "Family hikes with pushchair-friendly routes.",
+    "followers": 27000,
+    "engagement_rate": 0.088,
+    "audience": "Women 25-44, UK",
+    "formats": [
+      "Instagram reel",
+      "Instagram story"
+    ],
+    "min_rate": 250,
+    "usual_rate": 400,
+    "refused_categories": [],
+    "available_in_days": 1,
+    "behaviour": "schedule_sensitive",
+    "average_views": 15000,
+    "response_hours": 18,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Outdoors",
+      "Parenting",
+      "Travel"
+    ],
+    "audience_interests": [
+      "Outdoors",
+      "Parenting"
+    ],
+    "audience_countries": {
+      "UK": 0.77,
+      "IE": 0.09,
+      "US": 0.05
+    },
+    "average_likes": 2233,
+    "average_comments": 143
+  },
+  {
+    "id": "c16",
+    "name": "Kip Lindenmoor",
+    "niche": "Lifestyle",
+    "bio": "Minimal wardrobes, mended clothes and fewer things.",
+    "followers": 134000,
+    "engagement_rate": 0.046,
+    "audience": "Adults 18-44, US",
+    "formats": [
+      "Instagram reel",
+      "YouTube video"
+    ],
+    "min_rate": 1100,
+    "usual_rate": 1500,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 4,
+    "behaviour": "premium_protective",
+    "average_views": 47000,
+    "response_hours": 44,
+    "monthly_capacity": 2,
+    "current_bookings": 2,
+    "preferred_industries": [
+      "Lifestyle",
+      "Fashion"
+    ],
+    "audience_interests": [
+      "Fashion",
+      "Lifestyle"
+    ],
+    "audience_countries": {
+      "US": 0.52,
+      "UK": 0.17,
+      "DE": 0.06
+    },
+    "average_likes": 5979,
+    "average_comments": 185
+  },
+  {
+    "id": "c17",
+    "name": "Anouk Fairweather",
+    "niche": "Skincare",
+    "bio": "Skin diaries from someone who finally stopped over-exfoliating.",
+    "followers": 45000,
+    "engagement_rate": 0.079,
+    "audience": "Women 18-34, UK",
+    "formats": [
+      "Instagram reel",
+      "TikTok video"
+    ],
+    "min_rate": 450,
+    "usual_rate": 620,
+    "refused_categories": [],
+    "available_in_days": 2,
+    "behaviour": "rate_focused",
+    "average_views": 23000,
+    "response_hours": 9,
+    "monthly_capacity": 4,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Skincare",
+      "Wellness"
+    ],
+    "audience_interests": [
+      "Skincare",
+      "Beauty",
+      "Wellness"
+    ],
+    "audience_countries": {
+      "UK": 0.63,
+      "US": 0.17,
+      "IE": 0.06
+    },
+    "average_likes": 3413,
+    "average_comments": 142
+  },
+  {
+    "id": "c18",
+    "name": "Wes Tillery-Moon",
+    "niche": "Food",
+    "bio": "Hot sauce experiments and the science of chillies.",
+    "followers": 61000,
+    "engagement_rate": 0.067,
+    "audience": "Men 18-34, US",
+    "formats": [
+      "TikTok video",
+      "YouTube video"
+    ],
+    "min_rate": 500,
+    "usual_rate": 700,
+    "refused_categories": [],
+    "available_in_days": 2,
+    "behaviour": "minimal_deliverables",
+    "average_views": 34000,
+    "response_hours": 28,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Food",
+      "Entertainment"
+    ],
+    "audience_interests": [
+      "Food",
+      "Entertainment",
+      "Gaming"
+    ],
+    "audience_countries": {
+      "US": 0.7,
+      "CA": 0.08,
+      "UK": 0.08
+    },
+    "average_likes": 3883,
+    "average_comments": 204
+  },
+  {
+    "id": "c19",
+    "name": "Marisol Tennick",
+    "niche": "Fashion",
+    "bio": "Charity-shop outfits altered at a kitchen table.",
+    "followers": 8200,
+    "engagement_rate": 0.098,
+    "audience": "Women 18-24, US",
+    "formats": [
+      "TikTok video",
+      "Instagram reel"
+    ],
+    "min_rate": 100,
+    "usual_rate": 180,
+    "refused_categories": [],
+    "available_in_days": 0,
+    "behaviour": "new_and_eager",
+    "average_views": 5200,
+    "response_hours": 3,
+    "monthly_capacity": 5,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Fashion",
+      "Beauty",
+      "Lifestyle"
+    ],
+    "audience_interests": [
+      "Fashion",
+      "Beauty"
+    ],
+    "audience_countries": {
+      "US": 0.72,
+      "CA": 0.09,
+      "UK": 0.06
+    },
+    "average_likes": 756,
+    "average_comments": 48
+  },
+  {
+    "id": "c20",
+    "name": "Ansel Dovrington",
+    "niche": "Fashion",
+    "bio": "Tailoring explained, from lapels to trouser breaks.",
+    "followers": 265000,
+    "engagement_rate": 0.034,
+    "audience": "Men 25-44, UK",
+    "formats": [
+      "Instagram reel",
+      "YouTube video"
+    ],
+    "min_rate": 2000,
+    "usual_rate": 2700,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 6,
+    "behaviour": "premium_protective",
+    "average_views": 88000,
+    "response_hours": 50,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Fashion",
+      "Travel"
+    ],
+    "audience_interests": [
+      "Fashion",
+      "Travel",
+      "Finance"
+    ],
+    "audience_countries": {
+      "UK": 0.48,
+      "US": 0.24,
+      "DE": 0.07
+    },
+    "average_likes": 8740,
+    "average_comments": 270
+  },
+  {
+    "id": "c21",
+    "name": "Imogen Saltry",
+    "niche": "Fashion",
+    "bio": "Plus-size workwear reviewed on actual commutes.",
+    "followers": 71000,
+    "engagement_rate": 0.066,
+    "audience": "Women 25-44, US",
+    "formats": [
+      "Instagram reel",
+      "Instagram story",
+      "TikTok video"
+    ],
+    "min_rate": 600,
+    "usual_rate": 850,
+    "refused_categories": [],
+    "available_in_days": 2,
+    "behaviour": "creative_control",
+    "average_views": 33000,
+    "response_hours": 12,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Fashion",
+      "Lifestyle"
+    ],
+    "audience_interests": [
+      "Fashion",
+      "Lifestyle",
+      "Beauty"
+    ],
+    "audience_countries": {
+      "US": 0.67,
+      "CA": 0.11,
+      "UK": 0.08
+    },
+    "average_likes": 4499,
+    "average_comments": 187
+  },
+  {
+    "id": "c22",
+    "name": "Koji Wrenfield",
+    "niche": "Fashion",
+    "bio": "Sneaker restoration, one worn-out pair at a time.",
+    "followers": 690000,
+    "engagement_rate": 0.027,
+    "audience": "Men 18-34, US",
+    "formats": [
+      "TikTok video",
+      "YouTube video"
+    ],
+    "min_rate": 4200,
+    "usual_rate": 5600,
+    "refused_categories": [],
+    "available_in_days": 4,
+    "behaviour": "performance_open",
+    "average_views": 265000,
+    "response_hours": 24,
+    "monthly_capacity": 3,
+    "current_bookings": 2,
+    "preferred_industries": [
+      "Fashion",
+      "Gaming",
+      "Entertainment"
+    ],
+    "audience_interests": [
+      "Fashion",
+      "Entertainment",
+      "Gaming"
+    ],
+    "audience_countries": {
+      "US": 0.54,
+      "UK": 0.11,
+      "CA": 0.08
+    },
+    "average_likes": 17698,
+    "average_comments": 932
+  },
+  {
+    "id": "c23",
+    "name": "Petra Langmoor",
+    "niche": "Technology",
+    "bio": "Repairable gadgets, opened up and honestly rated.",
+    "followers": 93000,
+    "engagement_rate": 0.052,
+    "audience": "Men 25-44, US",
+    "formats": [
+      "YouTube video",
+      "TikTok video"
+    ],
+    "min_rate": 850,
+    "usual_rate": 1150,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 3,
+    "behaviour": "cautious_questioner",
+    "average_views": 42000,
+    "response_hours": 32,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Technology",
+      "Education"
+    ],
+    "audience_interests": [
+      "Technology",
+      "Gaming",
+      "Education"
+    ],
+    "audience_countries": {
+      "US": 0.51,
+      "UK": 0.14,
+      "DE": 0.1
+    },
+    "average_likes": 4546,
+    "average_comments": 290
+  },
+  {
+    "id": "c24",
+    "name": "Elio Farrowdale",
+    "niche": "Technology",
+    "bio": "Home automation for renters who can't drill holes.",
+    "followers": 24500,
+    "engagement_rate": 0.083,
+    "audience": "Adults 25-44, US",
+    "formats": [
+      "YouTube video",
+      "Instagram reel"
+    ],
+    "min_rate": 280,
+    "usual_rate": 390,
+    "refused_categories": [],
+    "available_in_days": 1,
+    "behaviour": "long_term_partner",
+    "average_views": 12500,
+    "response_hours": 11,
+    "monthly_capacity": 4,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Technology",
+      "Lifestyle"
+    ],
+    "audience_interests": [
+      "Technology",
+      "Lifestyle"
+    ],
+    "audience_countries": {
+      "US": 0.62,
+      "CA": 0.12,
+      "UK": 0.09
+    },
+    "average_likes": 1973,
+    "average_comments": 61
+  },
+  {
+    "id": "c25",
+    "name": "Sunniva Brackett",
+    "niche": "Technology",
+    "bio": "Phone photography lessons with no jargon.",
+    "followers": 345000,
+    "engagement_rate": 0.033,
+    "audience": "Adults 18-44, US",
+    "formats": [
+      "Instagram reel",
+      "TikTok video",
+      "YouTube video"
+    ],
+    "min_rate": 2400,
+    "usual_rate": 3300,
+    "refused_categories": [],
+    "available_in_days": 5,
+    "behaviour": "rate_focused",
+    "average_views": 141000,
+    "response_hours": 20,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Technology",
+      "Travel",
+      "Education"
+    ],
+    "audience_interests": [
+      "Technology",
+      "Travel",
+      "Education"
+    ],
+    "audience_countries": {
+      "US": 0.46,
+      "UK": 0.13,
+      "AU": 0.08
+    },
+    "average_likes": 10930,
+    "average_comments": 455
+  },
+  {
+    "id": "c26",
+    "name": "Osric Pellandine",
+    "niche": "Technology",
+    "bio": "Long reviews of laptops, keyboards and quiet fans.",
+    "followers": 1250000,
+    "engagement_rate": 0.021,
+    "audience": "Men 18-34, US",
+    "formats": [
+      "YouTube video"
+    ],
+    "min_rate": 7500,
+    "usual_rate": 9800,
+    "refused_categories": [
+      "Gambling",
+      "Alcohol"
+    ],
+    "available_in_days": 12,
+    "behaviour": "premium_protective",
+    "average_views": 410000,
+    "response_hours": 60,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Technology",
+      "Gaming"
+    ],
+    "audience_interests": [
+      "Technology",
+      "Gaming",
+      "Education"
+    ],
+    "audience_countries": {
+      "US": 0.44,
+      "UK": 0.12,
+      "CA": 0.08
+    },
+    "average_likes": 24938,
+    "average_comments": 1312
+  },
+  {
+    "id": "c27",
+    "name": "Liora Stannage",
+    "niche": "Travel",
+    "bio": "Weekend rail trips on a small budget.",
+    "followers": 68000,
+    "engagement_rate": 0.058,
+    "audience": "Adults 18-34, UK",
+    "formats": [
+      "Instagram reel",
+      "YouTube video"
+    ],
+    "min_rate": 550,
+    "usual_rate": 780,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 3,
+    "behaviour": "long_term_partner",
+    "average_views": 30000,
+    "response_hours": 16,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Travel",
+      "Food",
+      "Outdoors"
+    ],
+    "audience_interests": [
+      "Travel",
+      "Food",
+      "Outdoors"
+    ],
+    "audience_countries": {
+      "UK": 0.55,
+      "US": 0.15,
+      "DE": 0.09
+    },
+    "average_likes": 3707,
+    "average_comments": 237
+  },
+  {
+    "id": "c28",
+    "name": "Bashir Holloway-Kent",
+    "niche": "Travel",
+    "bio": "Street food and night markets, city by city.",
+    "followers": 415000,
+    "engagement_rate": 0.031,
+    "audience": "Adults 18-44, US",
+    "formats": [
+      "YouTube video",
+      "TikTok video"
+    ],
+    "min_rate": 2900,
+    "usual_rate": 3900,
+    "refused_categories": [
+      "Alcohol"
+    ],
+    "available_in_days": 9,
+    "behaviour": "creative_control",
+    "average_views": 170000,
+    "response_hours": 36,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Travel",
+      "Food"
+    ],
+    "audience_interests": [
+      "Travel",
+      "Food",
+      "Entertainment"
+    ],
+    "audience_countries": {
+      "US": 0.42,
+      "UK": 0.16,
+      "CA": 0.08
+    },
+    "average_likes": 12479,
+    "average_comments": 386
+  },
+  {
+    "id": "c29",
+    "name": "Fern Castellow",
+    "niche": "Travel",
+    "bio": "Accessible travel notes from a wheelchair user.",
+    "followers": 36000,
+    "engagement_rate": 0.079,
+    "audience": "Adults 25-54, US",
+    "formats": [
+      "Instagram reel",
+      "TikTok video"
+    ],
+    "min_rate": 400,
+    "usual_rate": 560,
+    "refused_categories": [],
+    "available_in_days": 2,
+    "behaviour": "cautious_questioner",
+    "average_views": 18500,
+    "response_hours": 21,
+    "monthly_capacity": 3,
+    "current_bookings": 0,
+    "preferred_industries": [
+      "Travel",
+      "Lifestyle",
+      "Wellness"
+    ],
+    "audience_interests": [
+      "Travel",
+      "Wellness",
+      "Lifestyle"
+    ],
+    "audience_countries": {
+      "US": 0.6,
+      "UK": 0.15,
+      "CA": 0.1
+    },
+    "average_likes": 2730,
+    "average_comments": 114
+  },
+  {
+    "id": "c30",
+    "name": "Dario Winslade",
+    "niche": "Travel",
+    "bio": "Van repairs, long roads and cheap campsites.",
+    "followers": 152000,
+    "engagement_rate": 0.042,
+    "audience": "Men 25-44, US",
+    "formats": [
+      "YouTube video",
+      "Instagram reel"
+    ],
+    "min_rate": 1200,
+    "usual_rate": 1600,
+    "refused_categories": [],
+    "available_in_days": 28,
+    "behaviour": "schedule_sensitive",
+    "average_views": 59000,
+    "response_hours": 70,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Travel",
+      "Outdoors",
+      "Technology"
+    ],
+    "audience_interests": [
+      "Travel",
+      "Outdoors",
+      "Technology"
+    ],
+    "audience_countries": {
+      "US": 0.59,
+      "CA": 0.14,
+      "AU": 0.07
+    },
+    "average_likes": 6065,
+    "average_comments": 319
+  },
+  {
+    "id": "c31",
+    "name": "Juno Aldercott",
+    "niche": "Gaming",
+    "bio": "Cosy farming games and calm commentary.",
+    "followers": 58000,
+    "engagement_rate": 0.076,
+    "audience": "Women 18-34, US",
+    "formats": [
+      "YouTube video",
+      "TikTok video"
+    ],
+    "min_rate": 480,
+    "usual_rate": 680,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 1,
+    "behaviour": "new_and_eager",
+    "average_views": 31000,
+    "response_hours": 4,
+    "monthly_capacity": 4,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Gaming",
+      "Lifestyle",
+      "Entertainment"
+    ],
+    "audience_interests": [
+      "Gaming",
+      "Entertainment",
+      "Lifestyle"
+    ],
+    "audience_countries": {
+      "US": 0.58,
+      "UK": 0.13,
+      "CA": 0.11
+    },
+    "average_likes": 4144,
+    "average_comments": 264
+  },
+  {
+    "id": "c32",
+    "name": "Rune Castellane",
+    "niche": "Gaming",
+    "bio": "Speedrun history told like a detective story.",
+    "followers": 310000,
+    "engagement_rate": 0.038,
+    "audience": "Men 18-34, US",
+    "formats": [
+      "YouTube video",
+      "TikTok video"
+    ],
+    "min_rate": 2300,
+    "usual_rate": 3000,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 4,
+    "behaviour": "creative_control",
+    "average_views": 138000,
+    "response_hours": 34,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Gaming",
+      "Technology",
+      "Entertainment"
+    ],
+    "audience_interests": [
+      "Gaming",
+      "Entertainment",
+      "Technology"
+    ],
+    "audience_countries": {
+      "US": 0.47,
+      "UK": 0.12,
+      "DE": 0.09
+    },
+    "average_likes": 11427,
+    "average_comments": 353
+  },
+  {
+    "id": "c33",
+    "name": "Tilda Brookhaven",
+    "niche": "Gaming",
+    "bio": "Board games that work for exactly two people.",
+    "followers": 14800,
+    "engagement_rate": 0.091,
+    "audience": "Adults 25-44, UK",
+    "formats": [
+      "Instagram reel",
+      "YouTube video"
+    ],
+    "min_rate": 180,
+    "usual_rate": 280,
+    "refused_categories": [],
+    "available_in_days": 1,
+    "behaviour": "minimal_deliverables",
+    "average_views": 8200,
+    "response_hours": 13,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Gaming",
+      "Lifestyle"
+    ],
+    "audience_interests": [
+      "Gaming",
+      "Lifestyle",
+      "Parenting"
+    ],
+    "audience_countries": {
+      "UK": 0.64,
+      "US": 0.16,
+      "IE": 0.06
+    },
+    "average_likes": 1293,
+    "average_comments": 54
+  },
+  {
+    "id": "c34",
+    "name": "Maddox Ferrelline",
+    "niche": "Gaming",
+    "bio": "Strategy game tournaments and patient beginner guides.",
+    "followers": 820000,
+    "engagement_rate": 0.026,
+    "audience": "Men 18-24, US",
+    "formats": [
+      "YouTube video",
+      "TikTok video"
+    ],
+    "min_rate": 4800,
+    "usual_rate": 6400,
+    "refused_categories": [],
+    "available_in_days": 7,
+    "behaviour": "rate_focused",
+    "average_views": 330000,
+    "response_hours": 27,
+    "monthly_capacity": 3,
+    "current_bookings": 3,
+    "preferred_industries": [
+      "Gaming",
+      "Technology"
+    ],
+    "audience_interests": [
+      "Gaming",
+      "Technology",
+      "Entertainment"
+    ],
+    "audience_countries": {
+      "US": 0.43,
+      "CA": 0.1,
+      "UK": 0.1
+    },
+    "average_likes": 20254,
+    "average_comments": 1066
+  },
+  {
+    "id": "c35",
+    "name": "Winifred Achterlund",
+    "niche": "Finance",
+    "bio": "Budgeting for freelancers with uneven income.",
+    "followers": 47000,
+    "engagement_rate": 0.064,
+    "audience": "Adults 25-44, US",
+    "formats": [
+      "Instagram reel",
+      "TikTok video"
+    ],
+    "min_rate": 600,
+    "usual_rate": 820,
+    "refused_categories": [
+      "Gambling",
+      "Alcohol"
+    ],
+    "available_in_days": 2,
+    "behaviour": "cautious_questioner",
+    "average_views": 22500,
+    "response_hours": 15,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Finance",
+      "Education"
+    ],
+    "audience_interests": [
+      "Finance",
+      "Education",
+      "Lifestyle"
+    ],
+    "audience_countries": {
+      "US": 0.75,
+      "CA": 0.1,
+      "UK": 0.05
+    },
+    "average_likes": 2828,
+    "average_comments": 180
+  },
+  {
+    "id": "c36",
+    "name": "Teodor Hensleigh",
+    "niche": "Finance",
+    "bio": "First pay cheque, first budget, no shouting.",
+    "followers": 128000,
+    "engagement_rate": 0.045,
+    "audience": "Adults 18-34, US",
+    "formats": [
+      "TikTok video",
+      "YouTube video"
+    ],
+    "min_rate": 1300,
+    "usual_rate": 1750,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 3,
+    "behaviour": "long_term_partner",
+    "average_views": 56000,
+    "response_hours": 19,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Finance",
+      "Technology",
+      "Education"
+    ],
+    "audience_interests": [
+      "Finance",
+      "Technology",
+      "Education"
+    ],
+    "audience_countries": {
+      "US": 0.7,
+      "CA": 0.09,
+      "UK": 0.07
+    },
+    "average_likes": 5587,
+    "average_comments": 173
+  },
+  {
+    "id": "c37",
+    "name": "Carys Nightingrove",
+    "niche": "Finance",
+    "bio": "A former bank clerk reads the small print for you.",
+    "followers": 390000,
+    "engagement_rate": 0.029,
+    "audience": "Adults 25-54, UK",
+    "formats": [
+      "YouTube video",
+      "Instagram reel"
+    ],
+    "min_rate": 3400,
+    "usual_rate": 4500,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 8,
+    "behaviour": "premium_protective",
+    "average_views": 120000,
+    "response_hours": 46,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Finance",
+      "Education"
+    ],
+    "audience_interests": [
+      "Finance",
+      "Education",
+      "Parenting"
+    ],
+    "audience_countries": {
+      "UK": 0.72,
+      "US": 0.08,
+      "IE": 0.07
+    },
+    "average_likes": 10858,
+    "average_comments": 452
+  },
+  {
+    "id": "c38",
+    "name": "Idris Quennell",
+    "niche": "Education",
+    "bio": "Short history lessons hidden in everyday objects.",
+    "followers": 176000,
+    "engagement_rate": 0.047,
+    "audience": "Adults 18-44, US",
+    "formats": [
+      "TikTok video",
+      "YouTube video"
+    ],
+    "min_rate": 1350,
+    "usual_rate": 1850,
+    "refused_categories": [],
+    "available_in_days": 2,
+    "behaviour": "creative_control",
+    "average_views": 82000,
+    "response_hours": 17,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Education",
+      "Travel",
+      "Entertainment"
+    ],
+    "audience_interests": [
+      "Education",
+      "Entertainment",
+      "Travel"
+    ],
+    "audience_countries": {
+      "US": 0.5,
+      "UK": 0.19,
+      "CA": 0.08
+    },
+    "average_likes": 7858,
+    "average_comments": 414
+  },
+  {
+    "id": "c39",
+    "name": "Saoirse Pemberly",
+    "niche": "Education",
+    "bio": "Language learning through recipes and songs.",
+    "followers": 33000,
+    "engagement_rate": 0.082,
+    "audience": "Women 18-34, UK",
+    "formats": [
+      "TikTok video",
+      "Instagram reel"
+    ],
+    "min_rate": 330,
+    "usual_rate": 470,
+    "refused_categories": [],
+    "available_in_days": 1,
+    "behaviour": "performance_open",
+    "average_views": 17500,
+    "response_hours": 7,
+    "monthly_capacity": 4,
+    "current_bookings": 2,
+    "preferred_industries": [
+      "Education",
+      "Travel",
+      "Food"
+    ],
+    "audience_interests": [
+      "Education",
+      "Travel",
+      "Food"
+    ],
+    "audience_countries": {
+      "UK": 0.46,
+      "IE": 0.21,
+      "US": 0.14
+    },
+    "average_likes": 2544,
+    "average_comments": 162
+  },
+  {
+    "id": "c40",
+    "name": "Mateus Oakridge",
+    "niche": "Education",
+    "bio": "Kitchen-table science for curious teenagers and parents.",
+    "followers": 540000,
+    "engagement_rate": 0.03,
+    "audience": "Adults 25-54, US",
+    "formats": [
+      "YouTube video",
+      "TikTok video"
+    ],
+    "min_rate": 3600,
+    "usual_rate": 4800,
+    "refused_categories": [
+      "Alcohol",
+      "Gambling"
+    ],
+    "available_in_days": 5,
+    "behaviour": "schedule_sensitive",
+    "average_views": 215000,
+    "response_hours": 30,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Education",
+      "Parenting",
+      "Technology"
+    ],
+    "audience_interests": [
+      "Education",
+      "Parenting",
+      "Technology"
+    ],
+    "audience_countries": {
+      "US": 0.57,
+      "CA": 0.1,
+      "UK": 0.1
+    },
+    "average_likes": 15714,
+    "average_comments": 486
+  },
+  {
+    "id": "c41",
+    "name": "Bettina Corrigall",
+    "niche": "Parenting",
+    "bio": "Twins, packed lunches and realistic bedtimes.",
+    "followers": 79000,
+    "engagement_rate": 0.061,
+    "audience": "Women 25-44, US",
+    "formats": [
+      "Instagram reel",
+      "Instagram story"
+    ],
+    "min_rate": 650,
+    "usual_rate": 900,
+    "refused_categories": [
+      "Alcohol",
+      "Gambling"
+    ],
+    "available_in_days": 2,
+    "behaviour": "long_term_partner",
+    "average_views": 34000,
+    "response_hours": 23,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Parenting",
+      "Food",
+      "Wellness"
+    ],
+    "audience_interests": [
+      "Parenting",
+      "Food",
+      "Wellness"
+    ],
+    "audience_countries": {
+      "US": 0.73,
+      "CA": 0.1,
+      "UK": 0.06
+    },
+    "average_likes": 4626,
+    "average_comments": 193
+  },
+  {
+    "id": "c42",
+    "name": "Lonan Fitzgarrick",
+    "niche": "Parenting",
+    "bio": "A stay-at-home dad learning to braid hair.",
+    "followers": 6400,
+    "engagement_rate": 0.105,
+    "audience": "Adults 25-44, US",
+    "formats": [
+      "TikTok video",
+      "Instagram reel"
+    ],
+    "min_rate": 90,
+    "usual_rate": 160,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 0,
+    "behaviour": "new_and_eager",
+    "average_views": 4300,
+    "response_hours": 4,
+    "monthly_capacity": 4,
+    "current_bookings": 0,
+    "preferred_industries": [
+      "Parenting",
+      "Beauty",
+      "Lifestyle"
+    ],
+    "audience_interests": [
+      "Parenting",
+      "Lifestyle"
+    ],
+    "audience_countries": {
+      "US": 0.69,
+      "CA": 0.1,
+      "IE": 0.06
+    },
+    "average_likes": 638,
+    "average_comments": 34
+  },
+  {
+    "id": "c43",
+    "name": "Amara Sedgebrook",
+    "niche": "Parenting",
+    "bio": "Toy rotation, small homes and fewer tantrums.",
+    "followers": 225000,
+    "engagement_rate": 0.039,
+    "audience": "Women 25-44, UK",
+    "formats": [
+      "Instagram reel",
+      "TikTok video"
+    ],
+    "min_rate": 1700,
+    "usual_rate": 2300,
+    "refused_categories": [
+      "Alcohol",
+      "Gambling"
+    ],
+    "available_in_days": 4,
+    "behaviour": "minimal_deliverables",
+    "average_views": 86000,
+    "response_hours": 38,
+    "monthly_capacity": 2,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Parenting",
+      "Education",
+      "Lifestyle"
+    ],
+    "audience_interests": [
+      "Parenting",
+      "Education",
+      "Lifestyle"
+    ],
+    "audience_countries": {
+      "UK": 0.6,
+      "US": 0.16,
+      "AU": 0.08
+    },
+    "average_likes": 8249,
+    "average_comments": 526
+  },
+  {
+    "id": "c44",
+    "name": "Greer Maplethorne",
+    "niche": "Parenting",
+    "bio": "Postpartum life without the filter, from a midwife.",
+    "followers": 51000,
+    "engagement_rate": 0.073,
+    "audience": "Women 25-44, US",
+    "formats": [
+      "Instagram reel",
+      "YouTube video"
+    ],
+    "min_rate": 520,
+    "usual_rate": 720,
+    "refused_categories": [
+      "Alcohol",
+      "Gambling"
+    ],
+    "available_in_days": 3,
+    "behaviour": "cautious_questioner",
+    "average_views": 25500,
+    "response_hours": 29,
+    "monthly_capacity": 3,
+    "current_bookings": 2,
+    "preferred_industries": [
+      "Parenting",
+      "Wellness",
+      "Skincare"
+    ],
+    "audience_interests": [
+      "Parenting",
+      "Wellness",
+      "Skincare"
+    ],
+    "audience_countries": {
+      "US": 0.65,
+      "CA": 0.12,
+      "UK": 0.1
+    },
+    "average_likes": 3611,
+    "average_comments": 112
+  },
+  {
+    "id": "c45",
+    "name": "Percival Dunmoor",
+    "niche": "Entertainment",
+    "bio": "One-man sketches about terrible office meetings.",
+    "followers": 960000,
+    "engagement_rate": 0.028,
+    "audience": "Adults 18-44, US",
+    "formats": [
+      "TikTok video",
+      "Instagram reel"
+    ],
+    "min_rate": 5500,
+    "usual_rate": 7400,
+    "refused_categories": [
+      "Gambling"
+    ],
+    "available_in_days": 6,
+    "behaviour": "creative_control",
+    "average_views": 420000,
+    "response_hours": 42,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Entertainment",
+      "Technology",
+      "Food"
+    ],
+    "audience_interests": [
+      "Entertainment",
+      "Lifestyle",
+      "Gaming"
+    ],
+    "audience_countries": {
+      "US": 0.52,
+      "UK": 0.16,
+      "CA": 0.09
+    },
+    "average_likes": 25805,
+    "average_comments": 1075
+  },
+  {
+    "id": "c46",
+    "name": "Odessa Trillick",
+    "niche": "Entertainment",
+    "bio": "Film costumes rebuilt and explained.",
+    "followers": 112000,
+    "engagement_rate": 0.053,
+    "audience": "Women 18-34, US",
+    "formats": [
+      "YouTube video",
+      "Instagram reel"
+    ],
+    "min_rate": 900,
+    "usual_rate": 1250,
+    "refused_categories": [],
+    "available_in_days": 3,
+    "behaviour": "performance_open",
+    "average_views": 54000,
+    "response_hours": 14,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Entertainment",
+      "Fashion"
+    ],
+    "audience_interests": [
+      "Entertainment",
+      "Fashion",
+      "Beauty"
+    ],
+    "audience_countries": {
+      "US": 0.56,
+      "UK": 0.17,
+      "CA": 0.08
+    },
+    "average_likes": 5639,
+    "average_comments": 297
+  },
+  {
+    "id": "c47",
+    "name": "Hollis Vanterpoole",
+    "niche": "Entertainment",
+    "bio": "Stand-up clips and notes on jokes that failed.",
+    "followers": 1600000,
+    "engagement_rate": 0.019,
+    "audience": "Adults 18-44, US",
+    "formats": [
+      "TikTok video",
+      "YouTube video",
+      "Instagram reel"
+    ],
+    "min_rate": 8800,
+    "usual_rate": 11500,
+    "refused_categories": [],
+    "available_in_days": 14,
+    "behaviour": "rate_focused",
+    "average_views": 610000,
+    "response_hours": 72,
+    "monthly_capacity": 3,
+    "current_bookings": 2,
+    "preferred_industries": [
+      "Entertainment",
+      "Food",
+      "Travel"
+    ],
+    "audience_interests": [
+      "Entertainment",
+      "Gaming",
+      "Food"
+    ],
+    "audience_countries": {
+      "US": 0.61,
+      "UK": 0.1,
+      "CA": 0.09
+    },
+    "average_likes": 28576,
+    "average_comments": 1824
+  },
+  {
+    "id": "c48",
+    "name": "Nerys Coldwater",
+    "niche": "Fitness",
+    "bio": "Strength training after fifty, taught gently.",
+    "followers": 29000,
+    "engagement_rate": 0.078,
+    "audience": "Women 45-64, US",
+    "formats": [
+      "Instagram reel",
+      "YouTube video"
+    ],
+    "min_rate": 320,
+    "usual_rate": 460,
+    "refused_categories": [
+      "Alcohol"
+    ],
+    "available_in_days": 1,
+    "behaviour": "schedule_sensitive",
+    "average_views": 14000,
+    "response_hours": 12,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Fitness",
+      "Wellness"
+    ],
+    "audience_interests": [
+      "Fitness",
+      "Wellness",
+      "Food"
+    ],
+    "audience_countries": {
+      "US": 0.66,
+      "UK": 0.14,
+      "CA": 0.09
+    },
+    "average_likes": 2194,
+    "average_comments": 68
+  },
+  {
+    "id": "c49",
+    "name": "Calliope Renshaw",
+    "niche": "Beauty",
+    "bio": "Nail art drawn freehand, wobbles included.",
+    "followers": 480000,
+    "engagement_rate": 0.035,
+    "audience": "Women 18-34, US",
+    "formats": [
+      "TikTok video",
+      "Instagram reel",
+      "Instagram story"
+    ],
+    "min_rate": 3100,
+    "usual_rate": 4200,
+    "refused_categories": [],
+    "available_in_days": 3,
+    "behaviour": "minimal_deliverables",
+    "average_views": 205000,
+    "response_hours": 25,
+    "monthly_capacity": 3,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Beauty",
+      "Fashion"
+    ],
+    "audience_interests": [
+      "Beauty",
+      "Fashion",
+      "Entertainment"
+    ],
+    "audience_countries": {
+      "US": 0.55,
+      "UK": 0.13,
+      "CA": 0.08
+    },
+    "average_likes": 16128,
+    "average_comments": 672
+  },
+  {
+    "id": "c50",
+    "name": "Jorah Pennywhistle",
+    "niche": "Food",
+    "bio": "Allergy-friendly baking that still tastes like cake.",
+    "followers": 22000,
+    "engagement_rate": 0.087,
+    "audience": "Women 25-44, US",
+    "formats": [
+      "Instagram reel",
+      "TikTok video"
+    ],
+    "min_rate": 260,
+    "usual_rate": 370,
+    "refused_categories": [],
+    "available_in_days": 0,
+    "behaviour": "performance_open",
+    "average_views": 12800,
+    "response_hours": 5,
+    "monthly_capacity": 4,
+    "current_bookings": 1,
+    "preferred_industries": [
+      "Food",
+      "Parenting",
+      "Wellness"
+    ],
+    "audience_interests": [
+      "Food",
+      "Parenting",
+      "Wellness"
+    ],
+    "audience_countries": {
+      "US": 0.68,
+      "CA": 0.1,
+      "UK": 0.09
+    },
+    "average_likes": 1818,
+    "average_comments": 96
+  }
+]
