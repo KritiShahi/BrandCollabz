@@ -1,6 +1,7 @@
 import os
 
-os.environ.update(LLM_PROVIDER="stub", DATABASE_URL="sqlite://")
+# The tests delete every table, so they use their own setting and never DATABASE_URL.
+os.environ.update(LLM_PROVIDER="stub", DATABASE_URL=os.environ.get("TEST_DATABASE_URL") or "sqlite://")
 
 import pytest  # noqa: E402
 from fastapi.testclient import TestClient  # noqa: E402
