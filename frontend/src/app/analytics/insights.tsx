@@ -5,7 +5,7 @@ import {
 } from "recharts";
 import { Empty, LoadError, Loading, PageHeader } from "@/components/states";
 import { api, usingSampleData } from "@/lib/api";
-import { INTENT_LABEL, STRATEGY_LABEL, percent } from "@/lib/format";
+import { STRATEGY_LABEL, percent } from "@/lib/format";
 import { useResource } from "@/lib/use-resource";
 import type { BanditAnalytics, EvaluationReport } from "@/types";
 
@@ -140,14 +140,6 @@ function Evaluation({ data }: { data: EvaluationReport }) {
           </table>
         </div>
       </div>
-      <h3 className="mt-9 mb-3 text-xl">How well replies are read</h3>
-      {data.intents ? (
-        <Confusion intents={data.intents} />
-      ) : (
-        <Empty title="Not measured yet">
-          Accuracy appears here after it has been tested on replies that a person has checked.
-        </Empty>
-      )}
     </section>
   );
 }
@@ -160,43 +152,6 @@ function Measure({ name, values }: { name: string; values: string[] }) {
         <td key={i} className="py-2 pr-3 whitespace-nowrap">{value}</td>
       ))}
     </tr>
-  );
-}
-
-function Confusion({ intents }: { intents: NonNullable<EvaluationReport["intents"]> }) {
-  const most = Math.max(...intents.confusion.flat(), 1);
-  return (
-    <div className="overflow-x-auto rounded-2xl border bg-card p-5">
-      <p className="text-sm">
-        {percent(intents.accuracy, 1)} read correctly, macro F1 {intents.macro_f1.toFixed(2)}, from{" "}
-        {intents.sample_size} checked replies.
-      </p>
-      <table className="tabular mt-4 text-center text-sm">
-        <thead>
-          <tr>
-            <th scope="col" className="pr-4 text-left font-normal text-muted-foreground">Actual / read as</th>
-            {intents.labels.map((l) => (
-              <th key={l} scope="col" className="px-3 pb-2 font-normal text-muted-foreground">{INTENT_LABEL[l]}</th>
-            ))}
-          </tr>
-        </thead>
-        <tbody>
-          {intents.confusion.map((row, i) => (
-            <tr key={intents.labels[i]}>
-              <th scope="row" className="pr-4 text-left font-semibold">{INTENT_LABEL[intents.labels[i]]}</th>
-              {row.map((count, j) => (
-                <td
-                  key={j} className="h-12 min-w-20 rounded-lg"
-                  style={{ background: `color-mix(in srgb, ${i === j ? "#2c8c73" : "#ff6b5e"} ${(count / most) * 50}%, white)` }}
-                >
-                  {count}
-                </td>
-              ))}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
   );
 }
 

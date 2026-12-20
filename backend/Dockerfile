@@ -1,5 +1,5 @@
 # Build from the project root, because the image also needs data/ and evaluation/results/:
-#   docker build -f backend/Dockerfile -t creatordeal .
+#   docker build -f backend/Dockerfile -t brandcollabz .
 FROM python:3.12-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1

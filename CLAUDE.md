@@ -1,10 +1,10 @@
-# CreatorDeal AI
+# BrandCollabz
 
 Working guide for this repository. `project_plan_starter.md` holds the longer specification. **Where the two differ, this file wins.**
 
 ## 1. Overview
 
-CreatorDeal AI helps a **talent manager** turn a brand offer into a creator's yes. It matches creators to a campaign, interprets their replies, and adapts the offer using a contextual bandit and a multi-turn negotiation agent.
+BrandCollabz helps a **talent manager** turn a brand offer into a creator's yes. It matches creators to a campaign, interprets their replies, and adapts the offer using a contextual bandit and a multi-turn negotiation agent.
 
 **Match → Interpret → Remember → Recommend → Negotiate → Validate / Escalate → Evaluate → Learn**
 
