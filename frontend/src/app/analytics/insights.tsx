@@ -7,7 +7,7 @@ import { Empty, LoadError, Loading, PageHeader } from "@/components/states";
 import { api, usingSampleData } from "@/lib/api";
 import { STRATEGY_LABEL, percent } from "@/lib/format";
 import { useResource } from "@/lib/use-resource";
-import type { BanditAnalytics, EvaluationReport } from "@/types";
+import type { BanditAnalytics, EvaluationReport, PolicyResult } from "@/types";
 
 const PRIMARY = "#7a3e8e";
 const LIGHT = "#c3a3cd";
@@ -98,24 +98,61 @@ function Approaches({ data }: { data: BanditAnalytics }) {
   );
 }
 
+/** Says in words how LinUCB compares with the fixed strategy, so a tie is never read as a win. */
+function verdict(policies: PolicyResult[]) {
+  const fixed = policies.find((p) => p.policy === "Same strategy every time");
+  const linucb = policies.find((p) => p.policy === "LinUCB");
+  if (usingSampleData || !fixed || !linucb) return null;
+  const gap = linucb.mean_reward - fixed.mean_reward;
+  const deals = `It agrees ${percent(linucb.acceptance_rate)} of deals, against ${percent(fixed.acceptance_rate)}.`;
+  if (Math.abs(gap) <= Math.max(linucb.reward_std, fixed.reward_std)) {
+    return `LinUCB earns about the same reward as the best single strategy. ${deals}`;
+  }
+  return `LinUCB earns ${gap > 0 ? "more" : "less"} reward than the best single strategy. ${deals}`;
+}
+
 function Evaluation({ data }: { data: EvaluationReport }) {
-  const plusMinus = (value: number, spread: number) => `${value.toFixed(2)} ± ${spread.toFixed(2)}`;
+  const perRun = data.notes?.test_deals_per_seed;
+  const runs = perRun
+    ? `${(data.seeds * perRun).toLocaleString("en-US")} deals, in ${data.seeds} runs of ${perRun} deals each,`
+    : `${data.seeds} runs`;
+  const source = `${data.simulated ? "Simulated. " : ""}${runs}`;
   return (
     <section>
       <h2 className="text-2xl">Does it beat simpler choices?</h2>
-      <p className="mt-1 max-w-3xl text-sm text-muted-foreground">
-        {data.simulated && "Simulated. "}
-        {data.seeds} runs on creator types left out of training: {data.held_out_types.join(", ").toLowerCase()}.
-      </p>
+      <div className="mt-5 space-y-10">
+        {data.familiar_types && (
+          <Comparison title="Creator types it has learned from" policies={data.familiar_types}>
+            {source} with the creator types used in training. None of these deals were used to train it.
+          </Comparison>
+        )}
+        <Comparison title="Creator types it has never seen" policies={data.policies}>
+          {source} with creator types left out of training: {data.held_out_types.join(", ").toLowerCase()}.
+        </Comparison>
+      </div>
+    </section>
+  );
+}
+
+function Comparison({
+  title, policies, children,
+}: { title: string; policies: PolicyResult[]; children: React.ReactNode }) {
+  const plusMinus = (value: number, spread: number) => `${value.toFixed(2)} ± ${spread.toFixed(2)}`;
+  const summary = verdict(policies);
+  return (
+    <div>
+      <h3 className="text-lg">{title}</h3>
+      <p className="mt-1 max-w-3xl text-sm text-muted-foreground">{children}</p>
+      {summary && <p className="mt-2 max-w-3xl text-sm font-semibold">{summary}</p>}
       <div className="mt-5 grid gap-5 lg:grid-cols-2">
         <Chart title="Average reward" note="Thin lines show how much runs varied">
-          <BarChart data={data.policies} margin={{ left: -16, right: 8 }}>
+          <BarChart data={policies} margin={{ left: -16, right: 8 }}>
             <CartesianGrid vertical={false} stroke="#e6dcea" />
-            <XAxis dataKey="policy" {...axis} interval={0} />
+            <XAxis dataKey="policy" {...axis} interval={0} tickFormatter={(name: string) => name.replace(" strategy", "")} />
             <YAxis domain={[0, 1]} {...axis} />
             <Tooltip {...tooltip} cursor={{ fill: "#f5f0f7" }} />
             <Bar isAnimationActive={false} dataKey="mean_reward" name="Reward" fill={PRIMARY} radius={[6, 6, 0, 0]} barSize={44}>
-              <ErrorBar dataKey="reward_std" stroke="#24142a" width={6} />
+              <ErrorBar isAnimationActive={false} dataKey="reward_std" stroke="#24142a" width={6} />
             </Bar>
           </BarChart>
         </Chart>
@@ -125,22 +162,22 @@ function Evaluation({ data }: { data: EvaluationReport }) {
             <thead className="text-left text-muted-foreground">
               <tr>
                 <th scope="col" className="pr-3 pb-2 font-normal">Measure</th>
-                {data.policies.map((p) => (
+                {policies.map((p) => (
                   <th key={p.policy} scope="col" className="pr-3 pb-2 font-normal">{p.policy}</th>
                 ))}
               </tr>
             </thead>
             <tbody className="divide-y">
-              <Measure name="Reward" values={data.policies.map((p) => plusMinus(p.mean_reward, p.reward_std))} />
-              <Measure name="Deals agreed" values={data.policies.map((p) => `${percent(p.acceptance_rate)} ± ${percent(p.acceptance_std)}`)} />
-              <Measure name="Within budget" values={data.policies.map((p) => percent(p.budget_compliance))} />
-              <Measure name="Sent to brand" values={data.policies.map((p) => percent(p.routed_to_brand))} />
-              <Measure name="Average turns" values={data.policies.map((p) => p.mean_turns.toFixed(1))} />
+              <Measure name="Reward" values={policies.map((p) => plusMinus(p.mean_reward, p.reward_std))} />
+              <Measure name="Deals agreed" values={policies.map((p) => `${percent(p.acceptance_rate)} ± ${percent(p.acceptance_std)}`)} />
+              <Measure name="Within budget" values={policies.map((p) => percent(p.budget_compliance))} />
+              <Measure name="Sent to brand" values={policies.map((p) => percent(p.routed_to_brand))} />
+              <Measure name="Average turns" values={policies.map((p) => p.mean_turns.toFixed(1))} />
             </tbody>
           </table>
         </div>
       </div>
-    </section>
+    </div>
   );
 }
 

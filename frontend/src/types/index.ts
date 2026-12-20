@@ -195,7 +195,11 @@ export interface EvaluationReport {
   simulated: boolean;
   seeds: number;
   held_out_types: string[];
+  /** Results on creator types left out of training. */
   policies: PolicyResult[];
+  /** Results on new deals with the creator types seen in training. Missing from older reports. */
+  familiar_types?: PolicyResult[];
+  notes?: { test_deals_per_seed: number };
   intents: {
     sample_size: number;
     accuracy: number;

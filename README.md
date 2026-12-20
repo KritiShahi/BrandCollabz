@@ -172,7 +172,9 @@ All three choices played the same deals, in 20 sets of 300.
 | Average reward, familiar types | 0.665 ± 0.016 | 0.613 ± 0.022 | **0.713 ± 0.015** |
 | Deals agreed, familiar types | 84.5% | 81.4% | **89.5%** |
 
-LinUCB beats random choice on both groups, and beats the best single strategy on familiar types. **On unseen types it closes slightly more deals, but doesn't beat the single strategy on reward.** Creator behaviour in the simulator is our own assumption, so these numbers don't predict real deals.
+On new deals involving familiar creator types, LinUCB achieved a 0.71 average reward and an 89% deal acceptance rate, compared with 0.66 reward and 84% acceptance for the best fixed-strategy baseline.
+
+On three held-out creator archetypes, LinUCB achieved an 85% acceptance rate compared with 83% for the fixed baseline, while maintaining 100% budget compliance. Its average reward was comparable but slightly lower than the static baseline.
 
 ### Live system
 
